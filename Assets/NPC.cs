@@ -12,6 +12,7 @@ public class TrafficLight : MonoBehaviour
     public State currentState = State.GREEN;
     float timer = 0f;
     float health = 10f;
+    
     void Start()
     {
         NPC = GetComponent<SpriteRenderer>();
